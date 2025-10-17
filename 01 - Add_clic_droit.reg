@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+; === POUR LES FICHIERS ===
+[HKEY_CLASSES_ROOT\*\shell\Compress...]
+"Icon"="%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe,0"
+
+[HKEY_CLASSES_ROOT\*\shell\Compress...\command]
+@="powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\\t1\\MyScript.ps1\" \"%1\""
+
+; === POUR LES DOSSIERS ===
+[HKEY_CLASSES_ROOT\Directory\shell\Compress...]
+"Icon"="%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe,0"
+
+[HKEY_CLASSES_ROOT\Directory\shell\Compress...\command]
+@="powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\\t1\\MyScript.ps1\" \"%1\""
